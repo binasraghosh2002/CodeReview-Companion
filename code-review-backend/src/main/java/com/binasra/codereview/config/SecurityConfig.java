@@ -75,7 +75,7 @@ public class SecurityConfig {
         // Allow Localhost and all Vercel deployments
         configuration.setAllowedOriginPatterns(List.of(
                 "http://localhost:5173",
-                "https://*.netlify.app"));
+                "https://*.vercel.app"));
 
         configuration.setAllowedMethods(List.of(
                 "GET",
