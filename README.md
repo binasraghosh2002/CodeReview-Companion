@@ -1,3 +1,63 @@
+## 📖 Project Overview
+
+Code reviews are a critical part of modern software development, helping teams improve code quality, detect bugs early, and maintain coding standards. However, many small teams, students, and developers often rely on scattered communication channels or generic note-taking tools to manage code review discussions, making it difficult to track feedback and collaborate effectively.
+
+**CodeReview Companion** addresses this challenge by providing a centralized platform where users can securely create, manage, and organize code reviews in one place. With JWT-based authentication, protected APIs, and a responsive interface, the application offers a seamless experience for managing the complete code review lifecycle.
+
+Whether you're reviewing your own code, collaborating with teammates, or maintaining a record of review feedback, the platform simplifies the process while ensuring secure access to user data.
+
+## 🎯 Problem Statement
+
+Developers frequently exchange code snippets and feedback through chat applications, emails, or documents, leading to:
+
+- Difficulty tracking review history
+- Scattered feedback across multiple platforms
+- Lack of secure access control
+- Poor organization of review requests
+- Time-consuming manual management
+
+This project provides a structured solution by centralizing code reviews into a single secure platform.
+
+## 🌍 Real-World Impact
+
+CodeReview Companion can be used by:
+
+- 👨‍💻 Software development teams to organize internal code reviews.
+- 🎓 Students collaborating on academic or open-source projects.
+- 🚀 Freelancers managing client code feedback.
+- 📚 Coding bootcamps and mentors reviewing student assignments.
+- 💼 Organizations looking for a lightweight code review management system.
+
+The application demonstrates industry-standard practices such as secure authentication, RESTful API development, cloud deployment, and scalable application architecture, making it suitable as both a learning project and a foundation for enterprise-level enhancements.
+
+## 🏗️ System Architecture
+
+```
+                +----------------------+
+                |      React App       |
+                | (Vite + Tailwind CSS)|
+                +----------+-----------+
+                           |
+                     REST APIs (Axios)
+                           |
+                           ▼
+             +----------------------------+
+             | Spring Boot REST Backend   |
+             | Spring Security + JWT      |
+             +------------+---------------+
+                          |
+                     Spring Data JPA
+                          |
+                          ▼
+              +------------------------+
+              | TiDB Cloud (MySQL)     |
+              +------------------------+
+```
+
+
+
+
+
 # 🚀 CodeReview Companion
 
 A full-stack web application that enables users to securely create, manage, and review code snippets. Built with **React**, **Spring Boot**, **Spring Security**, and **JWT Authentication**, the application demonstrates secure REST API development, cloud deployment, and modern frontend practices.
